@@ -1,12 +1,13 @@
 {
   "counts": {
-    "accounts": 2,
+    "accounts": 3,
     "users": 40
   },
   "encryption": "Fernet",
   "fingerprints": {
     "accounts": {
       "9d1f0e23493f78a77f51b287f3e36e1b94f09219f9883a7a3b614e797686ce4d": "e04b5f527a52b5e09335b044133deaca7baf4bcce45a7bfdb25ea6e1a9b513b8",
+      "9de879371f4760b7fa027da5d44eabd721f7f152cb55e7d4e3f509875f4f137c": "a8985e3a3fcd6343a6e44e67ca82ff9e4baca2c39d5670fadb1d9c24105203af",
       "9fea8d1a3121be7af68a7a309403cc4fac74f9f69d8ffe38ed78fcda264e5679": "abda19f5020cfab32489dea535f002644b8fd0d591e8dffc21844ec1924c921b"
     },
     "users": {
@@ -55,6 +56,7 @@
   "records": {
     "accounts": [
       "9d1f0e23493f78a77f51b287f3e36e1b94f09219f9883a7a3b614e797686ce4d",
+      "9de879371f4760b7fa027da5d44eabd721f7f152cb55e7d4e3f509875f4f137c",
       "9fea8d1a3121be7af68a7a309403cc4fac74f9f69d8ffe38ed78fcda264e5679"
     ],
     "users": [
@@ -101,5 +103,5 @@
     ]
   },
   "schema_version": 2,
-  "updated_at": "2026-12-03T15:11:58.366806+00:00"
+  "updated_at": "2026-12-03T15:41:41.970578+00:00"
 }
