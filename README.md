@@ -5,7 +5,7 @@ This public repository stores encrypted TeleGuard data snapshots. The encryption
 <!-- teleguard-data-mirror-status:start -->
 ## Mirror status
 
-- Last mirror update: `2026-12-21T13:21:25.663078+00:00`
+- Last mirror update: `2026-12-22T15:51:25.808525+00:00`
 - User records: 43
 - Account records: 4
 <!-- teleguard-data-mirror-status:end -->
